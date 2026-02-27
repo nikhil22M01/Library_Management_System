@@ -1,0 +1,244 @@
+================================================================================
+          LIBRARY MANAGEMENT SYSTEM - QUICK START GUIDE
+================================================================================
+
+🎯 GOAL: Get the project running in 15 minutes!
+
+================================================================================
+PART 1: ONE-TIME SETUP (Do this once)
+================================================================================
+
+STEP 1: Install XAMPP
+----------------------
+1. Go to: https://www.apachefriends.org/
+2. Download XAMPP for your OS (Windows/Mac/Linux)
+3. Install it (click Next, Next, Next...)
+4. Default location is fine (C:\xampp on Windows)
+
+STEP 2: Copy Project Files
+---------------------------
+1. Find the 'library_management_system' folder
+2. Copy the ENTIRE folder
+3. Paste it in: C:\xampp\htdocs\  (Windows)
+                /Applications/XAMPP/htdocs/  (Mac)
+
+   Final path: C:\xampp\htdocs\library_management_system
+
+STEP 3: Start XAMPP
+-------------------
+1. Open "XAMPP Control Panel" (search in Start Menu)
+2. Click "Start" for Apache   [should turn green]
+3. Click "Start" for MySQL    [should turn green]
+
+   If they don't start, try running as Administrator
+
+STEP 4: Create Database
+-----------------------
+1. Open browser, go to: http://localhost/phpmyadmin
+2. Click "New" (left side)
+3. Database name: library_db
+4. Click "Create"
+5. Click "Import" (top menu)
+6. Choose file: database_schema.sql (from project folder)
+7. Scroll down, click "Go"
+8. Wait for success message
+
+================================================================================
+PART 2: RUNNING THE PROJECT (Every time you use it)
+================================================================================
+
+STEP 1: Start XAMPP
+-------------------
+1. Open XAMPP Control Panel
+2. Start Apache (if not already green)
+3. Start MySQL (if not already green)
+
+STEP 2: Open in Browser
+-----------------------
+1. Open any web browser (Chrome, Firefox, etc.)
+2. Type in address bar: http://localhost/library_management_system
+3. Press Enter
+4. You should see the landing page!
+
+STEP 3: Register & Login
+-------------------------
+1. Click "Register" or "Create Account"
+2. Fill the form:
+   - Name: John Doe
+   - Email: john@test.com
+   - Phone: 9876543210
+   - Password: password123
+   - Confirm Password: password123
+3. Click "Register Now"
+4. Now login with:
+   - Email: john@test.com
+   - Password: password123
+
+STEP 4: Try the Features
+------------------------
+1. You're now in the Dashboard! 
+2. Click "Add Book" - add a test book
+3. Click "View Books" - see all books
+4. Click "Issue Book" - issue a book to yourself
+5. Click "Return Book" - return the book
+
+================================================================================
+TESTING WITH SAMPLE DATA
+================================================================================
+
+The database includes sample data! Try logging in with:
+
+Email: john@example.com
+Password: password123
+
+This account already has:
+- 10 sample books in the library
+- 2 other sample users
+- Some issued books to view
+
+================================================================================
+TROUBLESHOOTING (If Something Goes Wrong)
+================================================================================
+
+Problem: Can't access http://localhost/library_management_system
+Solution: 
+   ✓ Check Apache is GREEN in XAMPP
+   ✓ Try: http://127.0.0.1/library_management_system
+   ✓ Check spelling of folder name
+
+Problem: "Connection failed" error
+Solution:
+   ✓ Check MySQL is GREEN in XAMPP
+   ✓ Make sure you created database named: library_db
+   ✓ Make sure you imported database_schema.sql
+
+Problem: Blank white page
+Solution:
+   ✓ Check Apache is running
+   ✓ Make sure files are in: htdocs\library_management_system
+   ✓ Check all files are present
+
+Problem: CSS not showing (ugly page)
+Solution:
+   ✓ Clear browser cache (Ctrl + F5)
+   ✓ Check folder structure is correct
+   ✓ Make sure 'assets' folder is in project folder
+
+Problem: Can't login after registration
+Solution:
+   ✓ Use the exact email you registered with
+   ✓ Password is case-sensitive
+   ✓ Try registering again with different email
+
+Problem: Apache or MySQL won't start
+Solution:
+   ✓ Run XAMPP as Administrator (right-click → Run as admin)
+   ✓ Check if another program is using port 80 or 3306
+   ✓ Try changing ports in XAMPP config
+
+================================================================================
+IMPORTANT URLS TO REMEMBER
+================================================================================
+
+Landing Page:    http://localhost/library_management_system
+phpMyAdmin:      http://localhost/phpmyadmin
+XAMPP Dashboard: http://localhost/dashboard
+
+================================================================================
+FILE STRUCTURE CHECK
+================================================================================
+
+Your htdocs\library_management_system folder should contain:
+
+library_management_system/
+├── index.html
+├── login.php
+├── register.php
+├── dashboard.php
+├── add_book.php
+├── view_books.php
+├── issue_book.php
+├── return_book.php
+├── logout.php
+├── database_schema.sql
+├── README.md
+├── QUICK_START.txt (this file)
+├── includes/
+│   └── db_connect.php
+└── assets/
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── script.js
+
+If any file is missing, you need to get the complete project folder!
+
+================================================================================
+DAILY WORKFLOW
+================================================================================
+
+When you want to work on the project:
+
+1. Open XAMPP Control Panel
+2. Start Apache
+3. Start MySQL
+4. Open browser: http://localhost/library_management_system
+5. Login and use the system
+
+When you're done:
+
+1. Just close the browser
+2. (Optional) Stop Apache and MySQL in XAMPP
+3. Close XAMPP Control Panel
+
+Note: You can keep XAMPP running in the background if you want
+
+================================================================================
+NEXT STEPS (After Basic Setup)
+================================================================================
+
+✅ Successfully running the project? Great!
+
+Now try:
+1. Add 5 different books
+2. Register 2-3 different users
+3. Issue books to different users
+4. Practice returning books
+5. Search for books
+6. Check the dashboard statistics
+
+Advanced:
+1. Read the code comments to understand how it works
+2. Try modifying the CSS colors
+3. Add more book categories
+4. Customize the design
+
+================================================================================
+HELPFUL TIPS
+================================================================================
+
+💡 Keep XAMPP running when testing the project
+💡 Always use Chrome/Firefox (avoid Internet Explorer)
+💡 Press Ctrl+F5 to refresh if changes don't appear
+💡 Check XAMPP lights are GREEN before accessing project
+💡 Don't modify database tables directly - use the web interface
+💡 Read error messages carefully - they tell you what's wrong
+💡 When in doubt, restart Apache and MySQL in XAMPP
+
+================================================================================
+REMEMBER
+================================================================================
+
+✓ XAMPP must be running (Apache + MySQL green)
+✓ Database 'library_db' must exist
+✓ Project folder must be in htdocs
+✓ Use http://localhost/ (not file://)
+✓ Register before trying to login
+✓ Clear cache if CSS doesn't load
+
+================================================================================
+
+Need more help? Read the detailed README.md file!
+
+Happy Learning! 🎓📚
+================================================================================
